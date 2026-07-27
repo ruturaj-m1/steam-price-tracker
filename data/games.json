@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "app_id": "4704690",
+      "game_name": "MECCHA CHAMELEON",
+      "target_price": 200.0,
+      "user_id": 1,
+      "id": 1
+    },
+    {
+      "app_id": "1174180",
+      "game_name": "Red Dead Redemption 2",
+      "target_price": 2500.0,
+      "user_id": 1,
+      "id": 2
+    }
+  ],
+  "next_id": 3
+}

@@ -1,0 +1,26 @@
+application:
+  name: Steam Price Tracker
+
+steam:
+  base_url: "https://store.steampowered.com"
+  api_url: "https://store.steampowered.com/api/appdetails"
+  country: "in"
+
+browser:
+  name: chrome
+  headless: true
+  implicit_wait: 10
+  explicit_wait: 15
+  page_load_timeout: 30
+
+api:
+  timeout: 20
+  retry_count: 3
+
+email:
+  smtp_server: smtp.gmail.com
+  smtp_port: 587
+
+logging:
+  level: INFO
+  file: logs/app.log

@@ -1,0 +1,12 @@
+{
+  "items": [
+    {
+      "email": "test@gmail.com",
+      "password_salt": "3473f8a4e397f6fb36ab694162837f4d",
+      "password_hash": "f1677bef26db5e8e28f014e1b76376f2a006034692586f516223b62f0e5d9a67",
+      "created_at": "2026-07-27T18:17:52.959326",
+      "id": 1
+    }
+  ],
+  "next_id": 2
+}
